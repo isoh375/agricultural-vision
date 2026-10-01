@@ -1,1 +1,11 @@
-# Pin every dependency with its version, e.g. package==1.2.3
+# Packages imported by notebooks/main_analysis.ipynb.
+# TODO: pin versions (package==1.2.3) — the notebook ran on Colab and does not record them.
+tensorflow
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+opencv-python
+Pillow
+imgaug
