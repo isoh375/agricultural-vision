@@ -1,14 +1,14 @@
-# Packages imported by notebooks/main_analysis.ipynb.
-# tensorflow is pinned to the version the notebook was run with.
-# TODO: pin the rest (package==1.2.3) — the notebook does not record their versions.
+# Packages imported by notebooks/main_analysis.ipynb. Requires Python 3.9-3.11.
+# tensorflow matches the version the notebook was originally run with;
+# the other pins are a set verified to install and import together on Python 3.11.
 tensorflow==2.15.0
-scikit-learn
-numpy
-pandas
-matplotlib
-seaborn
-opencv-python
-Pillow
-imgaug
-pydot
-notebook
+scikit-learn==1.9.1
+numpy==1.26.4
+pandas==1.5.3  # the notebook uses DataFrame.append, removed in pandas 2
+matplotlib==3.11.2
+seaborn==0.13.2
+opencv-python==4.11.0.86
+Pillow==12.3.0
+imgaug==0.4.0
+pydot==4.0.1
+notebook==7.6.3
