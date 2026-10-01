@@ -1,20 +1,28 @@
-# Python
+# Large model files
+*.h5
+*.pkl
+*.joblib
+
+# Data files (too large for GitHub)
+*.csv
+*.zip
+*.json
+
+# Python cache
 __pycache__/
-*.py[cod]
-.venv/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Google Colab and Drive credentials
+*.json
+client_secret*.json
+
+# Virtual environments
 venv/
 env/
 .env
 
-# Jupyter
-.ipynb_checkpoints/
-
-# Models are too large to upload — keep the folder, ignore its contents
-models/*
-!models/.gitkeep
-
-# OS / editor
+# System files
 .DS_Store
 Thumbs.db
-.vscode/
-.idea/
