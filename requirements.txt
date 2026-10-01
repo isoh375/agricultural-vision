@@ -1,6 +1,7 @@
 # Packages imported by notebooks/main_analysis.ipynb.
-# TODO: pin versions (package==1.2.3) — the notebook ran on Colab and does not record them.
-tensorflow
+# tensorflow is pinned to the version the notebook was run with.
+# TODO: pin the rest (package==1.2.3) — the notebook does not record their versions.
+tensorflow==2.15.0
 scikit-learn
 numpy
 pandas
@@ -9,3 +10,5 @@ seaborn
 opencv-python
 Pillow
 imgaug
+pydot
+notebook
