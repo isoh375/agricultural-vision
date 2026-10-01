@@ -8,6 +8,10 @@
 *.zip
 *.json
 
+# Dataset images (download separately, see the setup cell in the notebook)
+data/raw/*
+!data/raw/.gitkeep
+
 # Python cache
 __pycache__/
 *.pyc
