@@ -123,6 +123,5 @@ src/               model_summary.py: describe a saved model
                    predict.py: placeholder, not implemented yet
 models/            trained models (not uploaded)
 figures/           figures used in this README
-reports/           analysis.md: placeholder for a written report
 requirements.txt   pinned dependencies
 ```

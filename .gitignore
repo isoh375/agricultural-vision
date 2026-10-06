@@ -3,6 +3,10 @@
 *.pkl
 *.joblib
 
+# Everything the notebook saves into models/ (including SavedModel folders)
+models/*
+!models/.gitkeep
+
 # Data files (too large for GitHub)
 *.csv
 *.zip
