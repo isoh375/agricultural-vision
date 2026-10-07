@@ -119,6 +119,7 @@ python src/model_summary.py models/final_31_best.h5
 ```
 data/raw/          dataset images (not uploaded, see Data)
 notebooks/         main_analysis.ipynb: the full analysis, with outputs
+                   experiments.ipynb: seed, colour and augmentation experiments (not run yet)
 src/               model_summary.py: describe a saved model
                    predict.py: placeholder, not implemented yet
 models/            trained models (not uploaded)
